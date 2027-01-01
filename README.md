@@ -2,7 +2,20 @@
 
 **Trade Promotion Effectiveness & Budget Optimization Engine**
 
-*Make every promotional investment count.*
+**[Open PromoPilot in your browser](https://mah-era.github.io/PromoPilot/)** · [Download the local application](https://github.com/Mah-era/PromoPilot/releases/latest)
+
+The live edition runs the analytical engine on your device. Allow roughly 75 MiB for the initial download and keep the tab open while the campaign panel loads. A desktop browser is recommended for large datasets. No installation or shared server database is needed.
+
+### Using the live edition
+
+- Choose a page from the left rail. You can filter campaigns, run forecasts, optimize allocations, save scenarios, validate uploads and generate reports directly in the browser.
+- The browser stores the workspace in IndexedDB and display preferences in local storage. Use one tab for edits. Each browser profile has its own data. Clearing site data, closing a private session or losing browser storage can erase your work. Keep original import files and download important results.
+- The web edition uses the built-in rule-based analyst. Optional external AI routing requires the local installation below. No private API key is bundled in the public site.
+- The public site runs on a shared GitHub Pages origin. Use the local installation for sensitive company files.
+
+### How the hosted version works
+
+The [gh-pages branch](https://github.com/Mah-era/PromoPilot/tree/gh-pages) contains the published application. Its [worker](https://github.com/Mah-era/PromoPilot/blob/gh-pages/worker.js) loads Pyodide 0.29.3, scientific packages, Python modules and the bundled data. It dispatches requests in memory through Flask's test client. The browser computes results and downloads report bytes without a Python server. The Python engine in the deployment archive uses the browser's persistent storage directory for generated datasets. The main branch remains the standalone local application. Changes to main require a separate deployment to gh-pages.
 
 PromoPilot helps a commercial team answer two questions. Which promotions earned their cost after allowing for substitution and buying ahead? Where should the next **৳10,000,000** go if the goal is profit, volume, reach, adoption or clearance?
 

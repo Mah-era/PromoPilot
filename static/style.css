@@ -2493,3 +2493,25 @@ input[type="range"]::-moz-range-thumb {
     padding-inline: 8px;
   }
 }
+
+.starting header button,
+.starting #format,
+.starting #toggle {
+  pointer-events: none;
+  opacity: 0.65;
+}
+.starting #title p {
+  max-width: 44ch;
+}
+.starting #content {
+  margin-top: 54px;
+  font-size: 16px;
+}
+.starting #content:before {
+  display: block;
+  content: "";
+  height: 3px;
+  background: var(--accent);
+  width: 120px;
+  margin-bottom: 16px;
+}

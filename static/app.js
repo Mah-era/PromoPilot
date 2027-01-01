@@ -94,7 +94,7 @@ const metric = (k) =>
 let page = 0,
   M,
   D,
-  F = JSON.parse(localStorage.filters || "null"),
+  F = JSON.parse(localStorage.promoPilotFilters || "null"),
   charts = {},
   tables = {},
   idx = 0,
@@ -167,25 +167,45 @@ function toast(t) {
   $("toast").hidden = false;
   setTimeout(() => ($("toast").hidden = true), 4800);
 }
-const processor=new Worker("worker.js"), pending=new Map();
-let job=0;
-processor.onmessage=({data:{message,id,error,result}})=>{
- if(message){content.textContent=message;return}
- const {resolve,reject}=pending.get(id);pending.delete(id);
- if(error) reject(Error(error));else resolve(result)
+const processor = new Worker("worker.js"),
+  pending = new Map();
+let job = 0;
+processor.onmessage = ({ data: { message, id, error, result } }) => {
+  if (message) {
+    content.textContent = message;
+    return;
+  }
+  const { resolve, reject } = pending.get(id);
+  pending.delete(id);
+  if (error) reject(Error(error));
+  else resolve(result);
 };
-processor.onerror=e=>{for(const task of pending.values())task.reject(Error(e.message));pending.clear()};
-async function api(op,data={}){
- let files=[],body={filters:F||{},...data};
- if(data instanceof FormData){
- files=data.getAll("files");body={names:files.map(f=>f.name),mapping:data.get("mapping")||"{}"};
- }
- const result=await new Promise((resolve,reject)=>{
- const id=++job;pending.set(id,{resolve,reject});processor.postMessage({id,op,payload:JSON.stringify(body),files})
- });
- return op==="export"?new Blob([result]):JSON.parse(result);
+processor.onerror = (e) => {
+  for (const task of pending.values()) task.reject(Error(e.message));
+  pending.clear();
+};
+async function api(op, data = {}) {
+  let files = [],
+    body = { filters: F || {}, ...data };
+  if (data instanceof FormData) {
+    files = data.getAll("files");
+    body = {
+      names: files.map((f) => f.name),
+      mapping: data.get("mapping") || "{}",
+    };
+  }
+  const result = await new Promise((resolve, reject) => {
+    const id = ++job;
+    pending.set(id, { resolve, reject });
+    processor.postMessage({ id, op, payload: JSON.stringify(body), files });
+  });
+  return op === "export" ? new Blob([result]) : JSON.parse(result);
 }
 window.onunhandledrejection = (e) => {
+  if (document.body.classList.contains("starting")) {
+    content.innerHTML =
+      'Unable to start this workspace. Check your network and browser storage. <button onclick="location.reload()">Retry</button>';
+  }
   toast(e.reason.message);
   if (dialog.open)
     $("drawer").insertAdjacentHTML(
@@ -583,7 +603,7 @@ async function init(reset = false) {
   editing = null;
   M = await api("meta");
   if (reset || !F) F = defaults();
-  $("format").value = localStorage.format || "Compact";
+  $("format").value = localStorage.promoPilotFormat || "Compact";
   chosen = M.scenarios.slice(0, 4).map((x) => x.id);
   config = {};
   planData = null;
@@ -591,13 +611,15 @@ async function init(reset = false) {
 }
 async function reload() {
   let s = ++seq;
-  localStorage.filters = JSON.stringify(F);
+  localStorage.promoPilotFilters = JSON.stringify(F);
   dialog.close();
   planData = null;
   content.textContent = "Reconciling campaign results…";
   let data = await api("view");
   if (s != seq) return;
   D = data;
+  document.body.classList.remove("starting");
+  content.removeAttribute("role");
   render();
 }
 const compactRail = matchMedia("(max-width:930px)");

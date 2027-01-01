@@ -1,0 +1,14 @@
+{
+  "missing_required_columns": "missing units",
+  "duplicate_transactions": "duplicate ID",
+  "negative_sales": "invalid units",
+  "invalid_dates": "invalid date",
+  "invalid_sku_references": "invalid sku reference",
+  "invalid_campaign_periods": "invalid campaign period",
+  "missing_prices": "missing price",
+  "inconsistent_financial_values": "inconsistent financial values",
+  "invalid_discount_percentage": "invalid percentage",
+  "empty_dataset": "empty dataset",
+  "incorrectly_formatted_currency": "unsupported currency",
+  "duplicate_outlet_ids": "duplicate ID"
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "case": 1,
+    "baseline": 1000,
+    "actual": 1500,
+    "price": 100,
+    "realized": 90,
+    "cost": 60,
+    "fixed": 2000,
+    "net": 135000,
+    "revenue": 35000,
+    "units": 500,
+    "uplift": 0.5,
+    "baseContribution": 40000,
+    "actualContribution": 45000,
+    "concession": 15000,
+    "spend": 17000,
+    "profit": 3000,
+    "roi": 0.17647058823529413,
+    "required": 1400,
+    "requiredUplift": 0.4
+  },
+  {
+    "case": 2,
+    "baseline": 1000,
+    "actual": 1300,
+    "price": 100,
+    "realized": 85,
+    "cost": 60,
+    "fixed": 2000,
+    "net": 110500,
+    "revenue": 10500,
+    "units": 300,
+    "uplift": 0.3,
+    "baseContribution": 40000,
+    "actualContribution": 32500,
+    "concession": 19500,
+    "spend": 21500,
+    "profit": -9500,
+    "roi": -0.4418604651162791,
+    "required": 1680,
+    "requiredUplift": 0.68
+  },
+  {
+    "case": 3,
+    "relatedBase": 800,
+    "relatedActual": 650,
+    "displaced": 150,
+    "displacementRate": 0.3,
+    "cannibalisation": 4500,
+    "profit": -1500
+  },
+  {
+    "case": 4,
+    "expectedPost": 1000,
+    "post": 800,
+    "forward": 200,
+    "dip": 5000,
+    "profit": 2500
+  }
+]

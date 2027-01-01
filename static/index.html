@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PromoPilot · Aurevia</title>
+    <link
+      rel="preload"
+      href="/static/geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/echarts.min.js"></script>
+    <script defer src="/static/lucide.min.js"></script>
+    <script defer src="/static/app.js"></script>
+    <script defer src="/static/pages.js"></script>
+    <script defer src="/static/decisions.js"></script>
+    <script defer src="/static/prism.js"></script>
+  </head>
+  <body data-page="0" data-light="high">
+    <aside id="rail">
+      <button
+        id="toggle"
+        aria-label="Toggle navigation"
+        aria-controls="rail"
+        onclick="toggleRail()"
+      >
+        <i data-lucide="panel-left"></i>
+      </button>
+      <nav aria-label="Workspace"></nav>
+    </aside>
+    <div class="scrim" onclick="toggleRail()"></div>
+    <div id="light" aria-hidden="true"><canvas id="prism"></canvas></div>
+    <header>
+      <button
+        class="mobile-nav"
+        aria-controls="rail"
+        aria-label="Open navigation"
+        onclick="toggleRail()"
+      >
+        <i data-lucide="menu"></i>
+      </button>
+      <button class="logo" onclick="go(0)" aria-label="PromoPilot overview">
+        <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+          <path
+            d="M1 33 10 3h14C39 3 36 23 21 23h-6l2-7h4c5 0 6-6 2-6h-7L9 33Z"
+            fill="currentColor"
+          />
+          <path d="M12 33 14.2 26H22l-2.2 7Z" fill="currentColor" /></svg
+        ><span>PromoPilot</span>
+      </button>
+      <strong>Aurevia Consumer Products</strong>
+      <div class="push"></div>
+      <select
+        id="format"
+        aria-label="Financial display"
+        onchange="
+          localStorage.format = value;
+          render();
+        "
+      >
+        <option>Compact</option>
+        <option>International</option>
+        <option>South Asian</option>
+      </select>
+      <button class="ai" aria-label="Ask Analyst" onclick="analyst()">
+        <span class="orb" aria-hidden="true"></span
+        ><span class="askTitle">Ask Analyst</span>
+      </button>
+      <button
+        id="export"
+        aria-label="Export report"
+        class="primary"
+        onclick="exportsMenu()"
+        hidden
+      >
+        <i data-lucide="download"></i><span>Export report</span>
+      </button>
+    </header>
+    <main>
+      <div class="space">
+        <div id="title"></div>
+        <div id="filters"></div>
+        <div id="content">Opening the campaign panel…</div>
+      </div>
+      <footer class="fine">
+        <span class="flag"></span> Bangladesh · BDT · Asia/Dhaka
+        <span id="disclosure"></span>
+      </footer>
+    </main>
+    <dialog aria-labelledby="drawerTitle">
+      <button
+        class="close"
+        onclick="document.querySelector('dialog').close()"
+        aria-label="Close"
+      >
+        <i data-lucide="x"></i>
+      </button>
+      <div id="drawer"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

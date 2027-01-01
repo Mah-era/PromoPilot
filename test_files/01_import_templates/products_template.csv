@@ -1,0 +1,151 @@
+sku,brandId,brand,category,product,variant,pack,price,cost,launch,status
+S001,1,Velora,Personal care,Velora wash Trial,Trial,6g sachet,5,2.84,2020-01-01,Active
+S002,1,Velora,Personal care,Velora wash Mini,Mini,30g,26,13.7,2020-01-01,Active
+S003,1,Velora,Personal care,Velora wash Fresh,Fresh,60g,52,26.99,2020-01-01,Active
+S004,1,Velora,Personal care,Velora wash Classic,Classic,100g,92,62.26,2020-01-01,Active
+S005,1,Velora,Personal care,Velora wash Care,Care,150g,136,69.14,2020-01-01,Active
+S006,1,Velora,Personal care,Velora wash Plus,Plus,200g,200,93.41,2020-01-01,Active
+S007,1,Velora,Personal care,Velora wash Premium,Premium,250g,256,165.9,2020-01-01,Active
+S008,1,Velora,Personal care,Velora wash Duo,Duo,2 × 150g,316,157.24,2020-01-01,Active
+S009,1,Velora,Personal care,Velora wash Family,Family,500g,432,278.87,2020-01-01,Active
+S010,1,Velora,Personal care,Velora wash Max,Max,3 × 250g,576,356.61,2023-12-15,Active
+S011,2,Dermelle,Personal care,Dermelle wash Trial,Trial,6g sachet,6,2.86,2020-01-01,Active
+S012,2,Dermelle,Personal care,Dermelle wash Mini,Mini,30g,29,14.0,2020-01-01,Active
+S013,2,Dermelle,Personal care,Dermelle wash Fresh,Fresh,60g,60,33.58,2020-01-01,Active
+S014,2,Dermelle,Personal care,Dermelle wash Classic,Classic,100g,106,66.09,2020-01-01,Active
+S015,2,Dermelle,Personal care,Dermelle wash Care,Care,150g,156,75.74,2020-01-01,Active
+S016,2,Dermelle,Personal care,Dermelle wash Plus,Plus,200g,230,114.84,2020-01-01,Active
+S017,2,Dermelle,Personal care,Dermelle wash Premium,Premium,250g,294,185.19,2020-01-01,Active
+S018,2,Dermelle,Personal care,Dermelle wash Duo,Duo,2 × 150g,363,192.9,2020-01-01,Active
+S019,2,Dermelle,Personal care,Dermelle wash Family,Family,500g,497,316.75,2020-01-01,Active
+S020,2,Dermelle,Personal care,Dermelle wash Max,Max,3 × 250g,662,321.25,2023-12-15,Active
+S021,3,Fresvia,Personal care,Fresvia wash Trial,Trial,6g sachet,6,4.0,2020-01-01,Active
+S022,3,Fresvia,Personal care,Fresvia wash Mini,Mini,30g,33,15.29,2020-01-01,Active
+S023,3,Fresvia,Personal care,Fresvia wash Fresh,Fresh,60g,68,33.53,2020-01-01,Active
+S024,3,Fresvia,Personal care,Fresvia wash Classic,Classic,100g,120,57.16,2020-01-01,Active
+S025,3,Fresvia,Personal care,Fresvia wash Care,Care,150g,177,107.77,2020-01-01,Active
+S026,3,Fresvia,Personal care,Fresvia wash Plus,Plus,200g,260,170.59,2020-01-01,Active
+S027,3,Fresvia,Personal care,Fresvia wash Premium,Premium,250g,333,159.15,2020-01-01,Active
+S028,3,Fresvia,Personal care,Fresvia wash Duo,Duo,2 × 150g,411,224.9,2020-01-01,Active
+S029,3,Fresvia,Personal care,Fresvia wash Family,Family,500g,562,366.31,2020-01-01,Active
+S030,3,Fresvia,Personal care,Fresvia wash Max,Max,3 × 250g,749,354.46,2023-12-15,Active
+S031,4,Silkena,Hair care,Silkena shampoo Trial,Trial,6g sachet,7,3.75,2020-01-01,Active
+S032,4,Silkena,Hair care,Silkena shampoo Mini,Mini,30g,37,20.25,2020-01-01,Active
+S033,4,Silkena,Hair care,Silkena shampoo Fresh,Fresh,60g,75,41.08,2020-01-01,Active
+S034,4,Silkena,Hair care,Silkena shampoo Classic,Classic,100g,133,88.3,2020-01-01,Active
+S035,4,Silkena,Hair care,Silkena shampoo Care,Care,150g,197,126.35,2020-01-01,Active
+S036,4,Silkena,Hair care,Silkena shampoo Plus,Plus,200g,290,196.6,2020-01-01,Active
+S037,4,Silkena,Hair care,Silkena shampoo Premium,Premium,250g,371,174.6,2020-01-01,Active
+S038,4,Silkena,Hair care,Silkena shampoo Duo,Duo,2 × 150g,458,254.83,2020-01-01,Active
+S039,4,Silkena,Hair care,Silkena shampoo Family,Family,500g,626,386.98,2020-01-01,Active
+S040,4,Silkena,Hair care,Silkena shampoo Max,Max,3 × 250g,835,510.56,2023-12-15,Active
+S041,5,Rootiva,Hair care,Rootiva shampoo Trial,Trial,6g sachet,5,3.33,2020-01-01,Active
+S042,5,Rootiva,Hair care,Rootiva shampoo Mini,Mini,30g,26,15.06,2020-01-01,Active
+S043,5,Rootiva,Hair care,Rootiva shampoo Fresh,Fresh,60g,52,25.76,2020-01-01,Active
+S044,5,Rootiva,Hair care,Rootiva shampoo Classic,Classic,100g,92,49.66,2020-01-01,Active
+S045,5,Rootiva,Hair care,Rootiva shampoo Care,Care,150g,136,67.58,2020-01-01,Active
+S046,5,Rootiva,Hair care,Rootiva shampoo Plus,Plus,200g,200,95.43,2020-01-01,Active
+S047,5,Rootiva,Hair care,Rootiva shampoo Premium,Premium,250g,256,171.68,2020-01-01,Active
+S048,5,Rootiva,Hair care,Rootiva shampoo Duo,Duo,2 × 150g,316,180.4,2020-01-01,Active
+S049,5,Rootiva,Hair care,Rootiva shampoo Family,Family,500g,432,225.56,2020-01-01,Active
+S050,5,Rootiva,Hair care,Rootiva shampoo Max,Max,3 × 250g,576,348.19,2023-12-15,Active
+S051,6,Purevia,Home care,Purevia cleaner Trial,Trial,6g sachet,6,3.32,2020-01-01,Active
+S052,6,Purevia,Home care,Purevia cleaner Mini,Mini,30g,29,19.63,2020-01-01,Active
+S053,6,Purevia,Home care,Purevia cleaner Fresh,Fresh,60g,60,29.87,2020-01-01,Active
+S054,6,Purevia,Home care,Purevia cleaner Classic,Classic,100g,106,56.51,2020-01-01,Active
+S055,6,Purevia,Home care,Purevia cleaner Care,Care,150g,156,80.25,2020-01-01,Active
+S056,6,Purevia,Home care,Purevia cleaner Plus,Plus,200g,230,139.35,2020-01-01,Active
+S057,6,Purevia,Home care,Purevia cleaner Premium,Premium,250g,294,142.97,2020-01-01,Active
+S058,6,Purevia,Home care,Purevia cleaner Duo,Duo,2 × 150g,363,231.82,2020-01-01,Active
+S059,6,Purevia,Home care,Purevia cleaner Family,Family,500g,497,294.55,2020-01-01,Active
+S060,6,Purevia,Home care,Purevia cleaner Max,Max,3 × 250g,662,368.74,2023-12-15,Active
+S061,7,Brightora,Home care,Brightora cleaner Trial,Trial,6g sachet,6,3.35,2020-01-01,Active
+S062,7,Brightora,Home care,Brightora cleaner Mini,Mini,30g,33,15.45,2020-01-01,Active
+S063,7,Brightora,Home care,Brightora cleaner Fresh,Fresh,60g,68,39.13,2020-01-01,Active
+S064,7,Brightora,Home care,Brightora cleaner Classic,Classic,100g,120,65.74,2020-01-01,Active
+S065,7,Brightora,Home care,Brightora cleaner Care,Care,150g,177,116.05,2020-01-01,Active
+S066,7,Brightora,Home care,Brightora cleaner Plus,Plus,200g,260,146.47,2020-01-01,Active
+S067,7,Brightora,Home care,Brightora cleaner Premium,Premium,250g,333,169.03,2020-01-01,Active
+S068,7,Brightora,Home care,Brightora cleaner Duo,Duo,2 × 150g,411,273.92,2020-01-01,Active
+S069,7,Brightora,Home care,Brightora cleaner Family,Family,500g,562,283.27,2020-01-01,Active
+S070,7,Brightora,Home care,Brightora cleaner Max,Max,3 × 250g,749,471.19,2023-12-15,Active
+S071,8,Cleansio,Home care,Cleansio cleaner Trial,Trial,6g sachet,7,4.15,2020-01-01,Active
+S072,8,Cleansio,Home care,Cleansio cleaner Mini,Mini,30g,37,23.91,2020-01-01,Active
+S073,8,Cleansio,Home care,Cleansio cleaner Fresh,Fresh,60g,75,45.02,2020-01-01,Active
+S074,8,Cleansio,Home care,Cleansio cleaner Classic,Classic,100g,133,86.66,2020-01-01,Active
+S075,8,Cleansio,Home care,Cleansio cleaner Care,Care,150g,197,107.68,2020-01-01,Active
+S076,8,Cleansio,Home care,Cleansio cleaner Plus,Plus,200g,290,159.05,2020-01-01,Active
+S077,8,Cleansio,Home care,Cleansio cleaner Premium,Premium,250g,371,217.72,2020-01-01,Active
+S078,8,Cleansio,Home care,Cleansio cleaner Duo,Duo,2 × 150g,458,305.12,2020-01-01,Active
+S079,8,Cleansio,Home care,Cleansio cleaner Family,Family,500g,626,292.4,2020-01-01,Active
+S080,8,Cleansio,Home care,Cleansio cleaner Max,Max,3 × 250g,835,491.02,2023-12-15,Active
+S081,9,Nutrelle,Food & beverages,Nutrelle blend Trial,Trial,6g sachet,5,3.39,2020-01-01,Active
+S082,9,Nutrelle,Food & beverages,Nutrelle blend Mini,Mini,30g,26,15.43,2020-01-01,Active
+S083,9,Nutrelle,Food & beverages,Nutrelle blend Fresh,Fresh,60g,52,33.6,2020-01-01,Active
+S084,9,Nutrelle,Food & beverages,Nutrelle blend Classic,Classic,100g,92,46.79,2020-01-01,Active
+S085,9,Nutrelle,Food & beverages,Nutrelle blend Care,Care,150g,136,82.7,2020-01-01,Active
+S086,9,Nutrelle,Food & beverages,Nutrelle blend Plus,Plus,200g,200,133.7,2020-01-01,Active
+S087,9,Nutrelle,Food & beverages,Nutrelle blend Premium,Premium,250g,256,145.85,2020-01-01,Active
+S088,9,Nutrelle,Food & beverages,Nutrelle blend Duo,Duo,2 × 150g,316,204.45,2020-01-01,Active
+S089,9,Nutrelle,Food & beverages,Nutrelle blend Family,Family,500g,432,254.83,2020-01-01,Active
+S090,9,Nutrelle,Food & beverages,Nutrelle blend Max,Max,3 × 250g,576,283.39,2023-12-15,Active
+S091,10,Savora,Food & beverages,Savora blend Trial,Trial,6g sachet,6,3.06,2020-01-01,Active
+S092,10,Savora,Food & beverages,Savora blend Mini,Mini,30g,29,15.52,2020-01-01,Active
+S093,10,Savora,Food & beverages,Savora blend Fresh,Fresh,60g,60,31.57,2020-01-01,Active
+S094,10,Savora,Food & beverages,Savora blend Classic,Classic,100g,106,54.38,2020-01-01,Active
+S095,10,Savora,Food & beverages,Savora blend Care,Care,150g,156,89.44,2020-01-01,Active
+S096,10,Savora,Food & beverages,Savora blend Plus,Plus,200g,230,106.55,2020-01-01,Active
+S097,10,Savora,Food & beverages,Savora blend Premium,Premium,250g,294,198.18,2020-01-01,Active
+S098,10,Savora,Food & beverages,Savora blend Duo,Duo,2 × 150g,363,241.18,2020-01-01,Active
+S099,10,Savora,Food & beverages,Savora blend Family,Family,500g,497,331.53,2020-01-01,Active
+S100,10,Savora,Food & beverages,Savora blend Max,Max,3 × 250g,662,420.81,2023-12-15,Active
+S101,11,Leafora,Food & beverages,Leafora blend Trial,Trial,6g sachet,6,3.17,2020-01-01,Active
+S102,11,Leafora,Food & beverages,Leafora blend Mini,Mini,30g,33,17.11,2020-01-01,Active
+S103,11,Leafora,Food & beverages,Leafora blend Fresh,Fresh,60g,68,35.24,2020-01-01,Active
+S104,11,Leafora,Food & beverages,Leafora blend Classic,Classic,100g,120,62.13,2020-01-01,Active
+S105,11,Leafora,Food & beverages,Leafora blend Care,Care,150g,177,81.54,2020-01-01,Active
+S106,11,Leafora,Food & beverages,Leafora blend Plus,Plus,200g,260,167.75,2020-01-01,Active
+S107,11,Leafora,Food & beverages,Leafora blend Premium,Premium,250g,333,211.9,2020-01-01,Active
+S108,11,Leafora,Food & beverages,Leafora blend Duo,Duo,2 × 150g,411,218.7,2020-01-01,Active
+S109,11,Leafora,Food & beverages,Leafora blend Family,Family,500g,562,273.89,2020-01-01,Active
+S110,11,Leafora,Food & beverages,Leafora blend Max,Max,3 × 250g,749,389.37,2023-12-15,Active
+S111,12,Dentiva,Oral care,Dentiva toothpaste Trial,Trial,6g sachet,7,4.55,2020-01-01,Active
+S112,12,Dentiva,Oral care,Dentiva toothpaste Mini,Mini,30g,37,21.22,2020-01-01,Active
+S113,12,Dentiva,Oral care,Dentiva toothpaste Fresh,Fresh,60g,75,36.92,2020-01-01,Active
+S114,12,Dentiva,Oral care,Dentiva toothpaste Classic,Classic,100g,133,84.42,2020-01-01,Active
+S115,12,Dentiva,Oral care,Dentiva toothpaste Care,Care,150g,197,129.63,2020-01-01,Active
+S116,12,Dentiva,Oral care,Dentiva toothpaste Plus,Plus,200g,290,147.37,2020-01-01,Active
+S117,12,Dentiva,Oral care,Dentiva toothpaste Premium,Premium,250g,371,184.07,2020-01-01,Active
+S118,12,Dentiva,Oral care,Dentiva toothpaste Duo,Duo,2 × 150g,458,225.37,2020-01-01,Active
+S119,12,Dentiva,Oral care,Dentiva toothpaste Family,Family,500g,626,334.54,2020-01-01,Active
+S120,12,Dentiva,Oral care,Dentiva toothpaste Max,Max,3 × 250g,835,452.85,2023-12-15,Active
+S121,13,Mintelle,Oral care,Mintelle toothpaste Trial,Trial,6g sachet,5,2.57,2020-01-01,Active
+S122,13,Mintelle,Oral care,Mintelle toothpaste Mini,Mini,30g,26,13.63,2020-01-01,Active
+S123,13,Mintelle,Oral care,Mintelle toothpaste Fresh,Fresh,60g,52,26.77,2020-01-01,Active
+S124,13,Mintelle,Oral care,Mintelle toothpaste Classic,Classic,100g,92,49.78,2020-01-01,Active
+S125,13,Mintelle,Oral care,Mintelle toothpaste Care,Care,150g,136,65.05,2020-01-01,Active
+S126,13,Mintelle,Oral care,Mintelle toothpaste Plus,Plus,200g,200,101.62,2020-01-01,Active
+S127,13,Mintelle,Oral care,Mintelle toothpaste Premium,Premium,250g,256,160.73,2020-01-01,Active
+S128,13,Mintelle,Oral care,Mintelle toothpaste Duo,Duo,2 × 150g,316,156.1,2020-01-01,Active
+S129,13,Mintelle,Oral care,Mintelle toothpaste Family,Family,500g,432,261.2,2020-01-01,Active
+S130,13,Mintelle,Oral care,Mintelle toothpaste Max,Max,3 × 250g,576,279.94,2023-12-15,Active
+S131,14,Hygiora,Hygiene,Hygiora soap Trial,Trial,6g sachet,6,4.03,2020-01-01,Active
+S132,14,Hygiora,Hygiene,Hygiora soap Mini,Mini,30g,29,16.11,2020-01-01,Active
+S133,14,Hygiora,Hygiene,Hygiora soap Fresh,Fresh,60g,60,34.52,2020-01-01,Active
+S134,14,Hygiora,Hygiene,Hygiora soap Classic,Classic,100g,106,71.03,2020-01-01,Active
+S135,14,Hygiora,Hygiene,Hygiora soap Care,Care,150g,156,85.15,2020-01-01,Active
+S136,14,Hygiora,Hygiene,Hygiora soap Plus,Plus,200g,230,108.08,2020-01-01,Active
+S137,14,Hygiora,Hygiene,Hygiora soap Premium,Premium,250g,294,155.07,2020-01-01,Active
+S138,14,Hygiora,Hygiene,Hygiora soap Duo,Duo,2 × 150g,363,219.46,2020-01-01,Active
+S139,14,Hygiora,Hygiene,Hygiora soap Family,Family,500g,497,310.7,2020-01-01,Active
+S140,14,Hygiora,Hygiene,Hygiora soap Max,Max,3 × 250g,662,424.9,2023-12-15,Active
+S141,15,Safelyn,Hygiene,Safelyn soap Trial,Trial,6g sachet,6,3.25,2020-01-01,Active
+S142,15,Safelyn,Hygiene,Safelyn soap Mini,Mini,30g,33,22.01,2020-01-01,Active
+S143,15,Safelyn,Hygiene,Safelyn soap Fresh,Fresh,60g,68,46.22,2020-01-01,Active
+S144,15,Safelyn,Hygiene,Safelyn soap Classic,Classic,100g,120,76.58,2020-01-01,Active
+S145,15,Safelyn,Hygiene,Safelyn soap Care,Care,150g,177,108.39,2020-01-01,Active
+S146,15,Safelyn,Hygiene,Safelyn soap Plus,Plus,200g,260,150.77,2020-01-01,Active
+S147,15,Safelyn,Hygiene,Safelyn soap Premium,Premium,250g,333,225.72,2020-01-01,Active
+S148,15,Safelyn,Hygiene,Safelyn soap Duo,Duo,2 × 150g,411,254.97,2020-01-01,Active
+S149,15,Safelyn,Hygiene,Safelyn soap Family,Family,500g,562,285.6,2020-01-01,Active
+S150,15,Safelyn,Hygiene,Safelyn soap Max,Max,3 × 250g,749,367.32,2023-12-15,Active

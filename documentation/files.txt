@@ -1,0 +1,87 @@
+    01_import_templates/
+        complete_import_template.xlsx
+        sales_template.csv
+        products_template.csv
+        promotions_template.csv
+        outlets_template.csv
+        trade_spend_template.csv
+        experiments_template.csv
+        geography_template.csv
+
+    02_valid_datasets/
+        small_demo_dataset.xlsx
+        medium_demo_dataset.xlsx
+        complete_business_dataset.xlsx
+        sales.csv
+        products.csv
+        promotions.csv
+        outlets.csv
+        trade_spend.csv
+        experiments.csv
+        geography.csv
+
+    03_business_cases/
+        01_profitable_promotion.xlsx
+        02_revenue_growth_profit_decline.xlsx
+        03_high_cannibalisation.xlsx
+        04_post_promotion_sales_dip.xlsx
+        05_price_elasticity.xlsx
+        06_retailer_incentive_optimization.xlsx
+        07_channel_performance.xlsx
+        08_budget_overrun.xlsx
+        09_break_even_analysis.xlsx
+        10_ab_testing_significant.xlsx
+        11_ab_testing_insignificant.xlsx
+        12_diminishing_returns.xlsx
+        13_budget_optimization.xlsx
+        14_new_product_adoption.xlsx
+        15_market_penetration.xlsx
+        16_slow_moving_inventory.xlsx
+        17_overlapping_promotions.xlsx
+
+    04_invalid_datasets/
+        missing_required_columns.xlsx
+        duplicate_transactions.csv
+        negative_sales.csv
+        invalid_dates.xlsx
+        invalid_sku_references.csv
+        invalid_campaign_periods.xlsx
+        missing_prices.csv
+        inconsistent_financial_values.xlsx
+        invalid_discount_percentage.csv
+        empty_dataset.xlsx
+        incorrectly_formatted_currency.csv
+        duplicate_outlet_ids.csv
+
+    05_edge_cases/
+        zero_baseline_sales.xlsx
+        zero_trade_spend.xlsx
+        negative_contribution_margin.xlsx
+        no_promotional_activity.xlsx
+        insufficient_experiment_sample.xlsx
+        identical_product_prices.xlsx
+        single_sku_dataset.xlsx
+        single_district_dataset.xlsx
+        infeasible_budget_constraints.xlsx
+        zero_available_budget.xlsx
+        overlapping_evaluation_windows.xlsx
+
+    06_expected_results/
+        expected_financial_results.xlsx
+        expected_financial_results.json
+        expected_optimization_results.json
+        expected_statistical_results.json
+        expected_validation_errors.json
+        manual_calculation_examples.md
+
+    07_large_dataset/
+        large_sales_dataset.csv.gz
+        supporting_master_data.xlsx
+        generation_configuration.json
+
+    08_sample_exports/
+        sample_executive_report.pdf
+        sample_management_presentation.pptx
+        sample_analytical_report.xlsx
+
+    TEST_FILE_INDEX.xlsx

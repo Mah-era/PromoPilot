@@ -1,0 +1,13 @@
+outlet,districtId,channel,size,area,campaign,arm
+1,1,General Trade,1.1349155300494,Rural,C0001,Treatment
+2,1,General Trade,1.17472265820926,Rural,C0001,Treatment
+3,1,General Trade,1.058338267331052,Urban,C0001,Control
+4,1,General Trade,1.1425263488926138,Urban,C0001,Control
+5,1,General Trade,0.9244612706253806,Rural,C0001,Treatment
+6,1,General Trade,0.9937729095881598,Rural,C0001,Control
+7,20,Modern Trade,1.0055535900951913,Urban,C0002,Treatment
+8,20,Modern Trade,1.1013506998369915,Urban,C0002,Treatment
+9,20,Modern Trade,1.0273929919242977,Rural,C0002,Control
+10,20,Modern Trade,1.133863999723768,Urban,C0002,Treatment
+11,20,Modern Trade,0.9904081984799019,Urban,C0002,Control
+12,20,Modern Trade,1.125648387121472,Urban,C0002,Control

@@ -1,0 +1,541 @@
+outlet,districtId,channel,size,area,campaign,arm
+1,1,General Trade,1.1349155300494,Rural,C0001,Treatment
+2,1,General Trade,1.17472265820926,Rural,C0001,Treatment
+3,1,General Trade,1.058338267331052,Urban,C0001,Control
+4,1,General Trade,1.1425263488926138,Urban,C0001,Control
+5,1,General Trade,0.9244612706253806,Rural,C0001,Treatment
+6,1,General Trade,0.9937729095881598,Rural,C0001,Control
+7,20,Modern Trade,1.0055535900951913,Urban,C0002,Treatment
+8,20,Modern Trade,1.1013506998369915,Urban,C0002,Treatment
+9,20,Modern Trade,1.0273929919242977,Rural,C0002,Control
+10,20,Modern Trade,1.133863999723768,Urban,C0002,Treatment
+11,20,Modern Trade,0.9904081984799019,Urban,C0002,Control
+12,20,Modern Trade,1.125648387121472,Urban,C0002,Control
+13,39,General Trade,0.9661673396685105,Urban,C0003,Control
+14,39,General Trade,1.0450796617539002,Urban,C0003,Treatment
+15,39,General Trade,0.8332902253320991,Urban,C0003,Treatment
+16,39,General Trade,0.9683898975178692,Urban,C0003,Control
+17,39,General Trade,0.8816510195038172,Urban,C0003,Control
+18,39,General Trade,0.9134054891551276,Rural,C0003,Treatment
+19,58,Wholesale,1.1276835652946868,Rural,C0004,Treatment
+20,58,Wholesale,0.9563948932114147,Rural,C0004,Control
+21,58,Wholesale,1.1852121407131235,Rural,C0004,Control
+22,58,Wholesale,1.1931555322965464,Rural,C0004,Treatment
+23,58,Wholesale,1.138321928672128,Rural,C0004,Treatment
+24,58,Wholesale,1.031994854641975,Rural,C0004,Control
+25,13,E-commerce,0.9960185784415432,Urban,C0005,Treatment
+26,13,E-commerce,0.8792444138366231,Urban,C0005,Treatment
+27,13,E-commerce,0.9428993360971781,Urban,C0005,Treatment
+28,13,E-commerce,1.1772723262259042,Urban,C0005,Control
+29,13,E-commerce,1.0939144984568012,Urban,C0005,Control
+30,13,E-commerce,0.9701210464613467,Urban,C0005,Control
+31,32,Modern Trade,1.1120475582570504,Urban,C0006,Treatment
+32,32,Modern Trade,1.147082027653737,Urban,C0006,Control
+33,32,Modern Trade,1.1999051272488683,Urban,C0006,Treatment
+34,32,Modern Trade,0.994053863587389,Urban,C0006,Control
+35,32,Modern Trade,0.8869866424199202,Rural,C0006,Control
+36,32,Modern Trade,0.868569642348162,Rural,C0006,Treatment
+37,51,General Trade,0.8505588992215133,Urban,C0007,Treatment
+38,51,General Trade,0.9012059207314903,Rural,C0007,Treatment
+39,51,General Trade,1.150868916814285,Urban,C0007,Treatment
+40,51,General Trade,1.0731512071154954,Rural,C0007,Control
+41,51,General Trade,0.8192850233841543,Urban,C0007,Control
+42,51,General Trade,1.1219912167702106,Urban,C0007,Control
+43,6,Wholesale,1.047435779273969,Rural,C0008,Treatment
+44,6,Wholesale,0.9434284908062139,Urban,C0008,Control
+45,6,Wholesale,1.0718243119240656,Urban,C0008,Treatment
+46,6,Wholesale,0.9034182945402912,Rural,C0008,Control
+47,6,Wholesale,1.1485928019915952,Urban,C0008,Treatment
+48,6,Wholesale,0.9668855778087739,Rural,C0008,Control
+49,25,General Trade,0.9109787127828018,Rural,C0009,Treatment
+50,25,General Trade,0.9394434408804119,Rural,C0009,Treatment
+51,25,General Trade,0.8347373915031591,Rural,C0009,Control
+52,25,General Trade,1.1335639893474714,Rural,C0009,Treatment
+53,25,General Trade,0.8956433634862009,Urban,C0009,Control
+54,25,General Trade,0.8533360693848888,Rural,C0009,Control
+55,44,E-commerce,1.0102085545328945,Urban,C0010,Control
+56,44,E-commerce,0.9329441522720882,Rural,C0010,Treatment
+57,44,E-commerce,0.846253831557952,Rural,C0010,Treatment
+58,44,E-commerce,1.1902278046016892,Rural,C0010,Control
+59,44,E-commerce,1.0925554354631708,Rural,C0010,Treatment
+60,44,E-commerce,1.1935425047012647,Rural,C0010,Control
+61,63,General Trade,0.8795012954402451,Rural,C0011,Treatment
+62,63,General Trade,1.1766293973873525,Rural,C0011,Control
+63,63,General Trade,1.0342111188949512,Rural,C0011,Control
+64,63,General Trade,1.0447728908094043,Urban,C0011,Treatment
+65,63,General Trade,1.1094129147751086,Urban,C0011,Control
+66,63,General Trade,0.904854043565006,Rural,C0011,Treatment
+67,18,General Trade,0.9078748464521206,Urban,C0012,Control
+68,18,General Trade,1.1994047397120176,Urban,C0012,Control
+69,18,General Trade,0.8276425914772605,Urban,C0012,Treatment
+70,18,General Trade,0.8683426009328602,Urban,C0012,Treatment
+71,18,General Trade,1.1205945160802766,Urban,C0012,Treatment
+72,18,General Trade,0.8788505854748611,Urban,C0012,Control
+73,37,General Trade,0.8370659444782604,Rural,C0013,Control
+74,37,General Trade,1.187354763121235,Rural,C0013,Control
+75,37,General Trade,1.1613753340854973,Urban,C0013,Treatment
+76,37,General Trade,0.8033815826654792,Rural,C0013,Control
+77,37,General Trade,1.0887388149799972,Urban,C0013,Treatment
+78,37,General Trade,0.8791959557889534,Rural,C0013,Treatment
+79,56,General Trade,0.8404707749923958,Rural,C0014,Treatment
+80,56,General Trade,1.1737940687396469,Rural,C0014,Control
+81,56,General Trade,1.158059122077708,Rural,C0014,Control
+82,56,General Trade,0.9630607714140313,Rural,C0014,Treatment
+83,56,General Trade,1.1987926927922212,Rural,C0014,Treatment
+84,56,General Trade,0.8250139173817412,Rural,C0014,Control
+85,11,Wholesale,0.8794587100400315,Urban,C0015,Treatment
+86,11,Wholesale,0.9040783741424183,Rural,C0015,Treatment
+87,11,Wholesale,0.9332722561101433,Rural,C0015,Treatment
+88,11,Wholesale,1.127698722091151,Urban,C0015,Control
+89,11,Wholesale,0.9542305537513216,Rural,C0015,Control
+90,11,Wholesale,1.1242386580794193,Urban,C0015,Control
+91,30,General Trade,1.0876833025019106,Rural,C0016,Treatment
+92,30,General Trade,1.0675679415725785,Rural,C0016,Treatment
+93,30,General Trade,1.0558142317790928,Rural,C0016,Control
+94,30,General Trade,0.829427975217635,Rural,C0016,Control
+95,30,General Trade,1.081461015338204,Urban,C0016,Treatment
+96,30,General Trade,0.8703267196586414,Rural,C0016,Control
+97,49,General Trade,0.8298635609862313,Urban,C0017,Treatment
+98,49,General Trade,0.9122799670392818,Rural,C0017,Treatment
+99,49,General Trade,0.8211133283456798,Urban,C0017,Control
+100,49,General Trade,1.0494040908642714,Urban,C0017,Treatment
+101,49,General Trade,0.8945742323257139,Rural,C0017,Control
+102,49,General Trade,0.9893236877131771,Rural,C0017,Control
+103,4,Modern Trade,1.074378146111302,Urban,C0018,Treatment
+104,4,Modern Trade,0.927442715262378,Rural,C0018,Treatment
+105,4,Modern Trade,0.8447515899119543,Urban,C0018,Control
+106,4,Modern Trade,1.0648043623105772,Urban,C0018,Treatment
+107,4,Modern Trade,1.1991335640536593,Rural,C0018,Control
+108,4,Modern Trade,1.0950741213563397,Urban,C0018,Control
+109,23,Wholesale,1.0661192183004318,Urban,C0019,Control
+110,23,Wholesale,0.8584967681317605,Rural,C0019,Treatment
+111,23,Wholesale,0.9092678179834728,Rural,C0019,Control
+112,23,Wholesale,0.8711313077612518,Rural,C0019,Treatment
+113,23,Wholesale,0.8084256913966804,Rural,C0019,Treatment
+114,23,Wholesale,1.1324316123383593,Rural,C0019,Control
+115,42,General Trade,0.8020317351423346,Urban,C0020,Treatment
+116,42,General Trade,1.0330739805633917,Urban,C0020,Control
+117,42,General Trade,1.0602199838253943,Rural,C0020,Treatment
+118,42,General Trade,1.1426623660045723,Urban,C0020,Treatment
+119,42,General Trade,0.8169643366573529,Rural,C0020,Control
+120,42,General Trade,1.1082850276958536,Rural,C0020,Control
+121,61,Modern Trade,1.0354744686521464,Rural,C0021,Control
+122,61,Modern Trade,0.9236522189189614,Rural,C0021,Control
+123,61,Modern Trade,1.1415895097100073,Urban,C0021,Treatment
+124,61,Modern Trade,1.0798343730905189,Urban,C0021,Treatment
+125,61,Modern Trade,0.8514843834169348,Urban,C0021,Treatment
+126,61,Modern Trade,1.0554538246451295,Urban,C0021,Control
+127,16,Modern Trade,0.9711584620931828,Rural,C0022,Treatment
+128,16,Modern Trade,0.8088449002926623,Rural,C0022,Treatment
+129,16,Modern Trade,0.9547492602022689,Rural,C0022,Treatment
+130,16,Modern Trade,1.1923470263424736,Rural,C0022,Control
+131,16,Modern Trade,0.8430832080655808,Rural,C0022,Control
+132,16,Modern Trade,1.0170407997743873,Urban,C0022,Control
+133,35,General Trade,0.8540894000253708,Rural,C0023,Control
+134,35,General Trade,1.0227527939693113,Urban,C0023,Treatment
+135,35,General Trade,0.8306536735492227,Rural,C0023,Treatment
+136,35,General Trade,1.070093151752328,Rural,C0023,Treatment
+137,35,General Trade,1.1439725814902646,Urban,C0023,Control
+138,35,General Trade,0.8767163735789827,Rural,C0023,Control
+139,54,Modern Trade,0.8871295849734295,Urban,C0024,Treatment
+140,54,Modern Trade,0.9850669230686682,Rural,C0024,Treatment
+141,54,Modern Trade,0.9184515302554667,Urban,C0024,Treatment
+142,54,Modern Trade,1.1517288500166127,Urban,C0024,Control
+143,54,Modern Trade,1.0598042769386222,Urban,C0024,Control
+144,54,Modern Trade,1.1449673901975141,Urban,C0024,Control
+145,9,Wholesale,0.9552739208751215,Urban,C0025,Control
+146,9,Wholesale,1.152699047362138,Urban,C0025,Treatment
+147,9,Wholesale,0.8298598482009149,Urban,C0025,Control
+148,9,Wholesale,1.0905296742863955,Urban,C0025,Treatment
+149,9,Wholesale,1.1510402524856913,Urban,C0025,Control
+150,9,Wholesale,0.9345893407147424,Urban,C0025,Treatment
+151,28,E-commerce,1.1886648001687974,Rural,C0026,Control
+152,28,E-commerce,0.9979379056575253,Rural,C0026,Treatment
+153,28,E-commerce,0.8311748397554477,Urban,C0026,Control
+154,28,E-commerce,0.9312139023593993,Rural,C0026,Control
+155,28,E-commerce,0.9262432257600574,Urban,C0026,Treatment
+156,28,E-commerce,1.174617125488533,Urban,C0026,Treatment
+157,47,Convenience Stores,1.068079915347403,Urban,C0027,Treatment
+158,47,Convenience Stores,1.0452445456938593,Urban,C0027,Control
+159,47,Convenience Stores,1.17823591178506,Rural,C0027,Treatment
+160,47,Convenience Stores,0.956620599732259,Rural,C0027,Control
+161,47,Convenience Stores,1.058929185325213,Urban,C0027,Treatment
+162,47,Convenience Stores,0.8154303687496143,Urban,C0027,Control
+163,2,General Trade,1.0596679572331749,Urban,C0028,Control
+164,2,General Trade,0.8219687934234574,Rural,C0028,Control
+165,2,General Trade,1.1344891698580448,Rural,C0028,Treatment
+166,2,General Trade,0.8287375476285446,Rural,C0028,Treatment
+167,2,General Trade,0.8928704407270062,Rural,C0028,Control
+168,2,General Trade,0.8938853467305714,Rural,C0028,Treatment
+169,21,Wholesale,1.0632740407606343,Rural,C0029,Treatment
+170,21,Wholesale,0.8289042442903336,Urban,C0029,Treatment
+171,21,Wholesale,1.139801022289657,Rural,C0029,Control
+172,21,Wholesale,0.9535794412462554,Rural,C0029,Control
+173,21,Wholesale,0.9516719206309112,Urban,C0029,Control
+174,21,Wholesale,1.1010005092500363,Urban,C0029,Treatment
+175,40,General Trade,0.9281900535599882,Urban,C0030,Treatment
+176,40,General Trade,1.0330487434310511,Rural,C0030,Treatment
+177,40,General Trade,0.9998974996784523,Urban,C0030,Control
+178,40,General Trade,0.8840931925561536,Urban,C0030,Control
+179,40,General Trade,1.1693432881086232,Urban,C0030,Treatment
+180,40,General Trade,1.1432709664395555,Urban,C0030,Control
+181,59,Wholesale,0.9307116171851882,Urban,C0031,Control
+182,59,Wholesale,0.9862925514889826,Rural,C0031,Control
+183,59,Wholesale,1.0744518874098425,Rural,C0031,Treatment
+184,59,Wholesale,0.8849158672847199,Rural,C0031,Control
+185,59,Wholesale,0.9181858211131821,Urban,C0031,Treatment
+186,59,Wholesale,1.1552719266410483,Rural,C0031,Treatment
+187,14,E-commerce,1.1868359266012218,Rural,C0032,Control
+188,14,E-commerce,0.9186827643127006,Rural,C0032,Treatment
+189,14,E-commerce,1.0309876546226375,Rural,C0032,Control
+190,14,E-commerce,1.010122960369134,Rural,C0032,Treatment
+191,14,E-commerce,0.910649205197989,Rural,C0032,Treatment
+192,14,E-commerce,1.0034099938062502,Rural,C0032,Control
+193,33,Modern Trade,1.0542918469329707,Rural,C0033,Treatment
+194,33,Modern Trade,0.900600026948451,Rural,C0033,Control
+195,33,Modern Trade,1.1853542943276258,Urban,C0033,Control
+196,33,Modern Trade,0.8379146649401059,Rural,C0033,Treatment
+197,33,Modern Trade,0.8162011993143025,Rural,C0033,Treatment
+198,33,Modern Trade,1.004023037638944,Urban,C0033,Control
+199,52,Wholesale,0.8756331697947402,Urban,C0034,Treatment
+200,52,Wholesale,1.1221602209425665,Urban,C0034,Treatment
+201,52,Wholesale,0.9129314125001393,Urban,C0034,Control
+202,52,Wholesale,1.1979775165051212,Rural,C0034,Control
+203,52,Wholesale,1.141628406008839,Rural,C0034,Control
+204,52,Wholesale,0.8920950790844177,Rural,C0034,Treatment
+205,7,General Trade,1.0546757598051788,Rural,C0035,Treatment
+206,7,General Trade,0.8266535353846405,Rural,C0035,Control
+207,7,General Trade,1.1321114968376922,Rural,C0035,Treatment
+208,7,General Trade,1.1342294531001835,Rural,C0035,Treatment
+209,7,General Trade,1.098478907769377,Rural,C0035,Control
+210,7,General Trade,1.174566401037874,Rural,C0035,Control
+211,26,Wholesale,0.9433707384324203,Rural,C0036,Control
+212,26,Wholesale,1.0507064665303154,Rural,C0036,Treatment
+213,26,Wholesale,0.9651117962987326,Rural,C0036,Treatment
+214,26,Wholesale,0.993089500315345,Rural,C0036,Treatment
+215,26,Wholesale,0.8923164182359659,Urban,C0036,Control
+216,26,Wholesale,1.0087337387276272,Rural,C0036,Control
+217,45,Wholesale,0.9274288619752215,Rural,C0037,Control
+218,45,Wholesale,1.1053868655758725,Rural,C0037,Treatment
+219,45,Wholesale,1.1650819242690826,Rural,C0037,Treatment
+220,45,Wholesale,0.9432040959829218,Urban,C0037,Control
+221,45,Wholesale,0.8108031288229343,Urban,C0037,Treatment
+222,45,Wholesale,0.9539285481531674,Rural,C0037,Control
+223,64,General Trade,1.059674973093676,Urban,C0038,Control
+224,64,General Trade,1.104825712900645,Urban,C0038,Control
+225,64,General Trade,1.1607971299310025,Rural,C0038,Treatment
+226,64,General Trade,1.008739205083679,Rural,C0038,Control
+227,64,General Trade,1.0045250601184665,Urban,C0038,Treatment
+228,64,General Trade,1.0859017458286542,Urban,C0038,Treatment
+229,19,E-commerce,1.1775195008007768,Rural,C0039,Treatment
+230,19,E-commerce,1.0984545551181475,Urban,C0039,Control
+231,19,E-commerce,0.9315309191235509,Urban,C0039,Treatment
+232,19,E-commerce,0.8527713958092126,Rural,C0039,Control
+233,19,E-commerce,0.859395181088184,Rural,C0039,Control
+234,19,E-commerce,1.0764584812577547,Rural,C0039,Treatment
+235,38,Convenience Stores,1.0571177398336755,Urban,C0040,Control
+236,38,Convenience Stores,0.932384779724484,Rural,C0040,Control
+237,38,Convenience Stores,0.8720155500184478,Urban,C0040,Treatment
+238,38,Convenience Stores,1.1535467685034348,Urban,C0040,Control
+239,38,Convenience Stores,0.8497577400615672,Rural,C0040,Treatment
+240,38,Convenience Stores,1.0274461533060122,Urban,C0040,Treatment
+241,57,General Trade,1.1901043755833016,Rural,C0041,Control
+242,57,General Trade,0.884348834684883,Rural,C0041,Control
+243,57,General Trade,1.1432834560668246,Rural,C0041,Treatment
+244,57,General Trade,1.1659142329967258,Urban,C0041,Treatment
+245,57,General Trade,0.8175418186138063,Rural,C0041,Control
+246,57,General Trade,0.806168139188386,Rural,C0041,Treatment
+247,12,Convenience Stores,1.1120491224786861,Urban,C0042,Treatment
+248,12,Convenience Stores,1.0232638397684748,Rural,C0042,Treatment
+249,12,Convenience Stores,1.0516433804130982,Urban,C0042,Control
+250,12,Convenience Stores,0.9067835633144511,Rural,C0042,Control
+251,12,Convenience Stores,1.1241206786101055,Urban,C0042,Control
+252,12,Convenience Stores,1.15346612797166,Rural,C0042,Treatment
+253,31,General Trade,1.1160136883338947,Urban,C0043,Control
+254,31,General Trade,0.9986248789084429,Rural,C0043,Treatment
+255,31,General Trade,0.8404963717137677,Rural,C0043,Control
+256,31,General Trade,0.9888111244082823,Rural,C0043,Treatment
+257,31,General Trade,1.1429572496130456,Urban,C0043,Treatment
+258,31,General Trade,1.1480528954909468,Rural,C0043,Control
+259,50,General Trade,1.0612503571880516,Rural,C0044,Control
+260,50,General Trade,1.124673508033377,Rural,C0044,Control
+261,50,General Trade,1.1094115448983808,Rural,C0044,Treatment
+262,50,General Trade,1.1921117477089676,Urban,C0044,Control
+263,50,General Trade,0.8716435143617977,Urban,C0044,Treatment
+264,50,General Trade,0.80708854230029,Rural,C0044,Treatment
+265,5,General Trade,1.1711109009113623,Rural,C0045,Treatment
+266,5,General Trade,0.8072892077891538,Rural,C0045,Treatment
+267,5,General Trade,1.07778186591655,Rural,C0045,Control
+268,5,General Trade,0.8394199251832715,Rural,C0045,Control
+269,5,General Trade,0.84557333170156,Urban,C0045,Control
+270,5,General Trade,1.0784790902314552,Rural,C0045,Treatment
+271,24,General Trade,0.8844967280795463,Rural,C0046,Control
+272,24,General Trade,1.0124695406039979,Rural,C0046,Treatment
+273,24,General Trade,0.9219412278607814,Rural,C0046,Treatment
+274,24,General Trade,0.8047791502653384,Urban,C0046,Treatment
+275,24,General Trade,0.8561674749408609,Rural,C0046,Control
+276,24,General Trade,1.1267205849714297,Rural,C0046,Control
+277,43,General Trade,1.1088318410162425,Urban,C0047,Control
+278,43,General Trade,0.8094098186195331,Urban,C0047,Treatment
+279,43,General Trade,0.9885656224393625,Urban,C0047,Control
+280,43,General Trade,0.947205784650211,Rural,C0047,Control
+281,43,General Trade,1.1670246316792263,Rural,C0047,Treatment
+282,43,General Trade,1.0747406059651752,Rural,C0047,Treatment
+283,62,Modern Trade,0.8221695967487714,Rural,C0048,Treatment
+284,62,Modern Trade,1.1786448570890828,Urban,C0048,Control
+285,62,Modern Trade,1.13999330179025,Urban,C0048,Control
+286,62,Modern Trade,0.8987734852873595,Urban,C0048,Treatment
+287,62,Modern Trade,0.9019798600191711,Urban,C0048,Control
+288,62,Modern Trade,1.1973525314032902,Urban,C0048,Treatment
+289,17,Wholesale,0.8309073910552268,Rural,C0049,Treatment
+290,17,Wholesale,0.9456129289743224,Urban,C0049,Treatment
+291,17,Wholesale,0.869043723030518,Rural,C0049,Control
+292,17,Wholesale,0.820560661937332,Rural,C0049,Control
+293,17,Wholesale,0.9593171457354246,Rural,C0049,Control
+294,17,Wholesale,1.1198269018269125,Rural,C0049,Treatment
+295,36,General Trade,1.104614453987039,Urban,C0050,Treatment
+296,36,General Trade,1.0998837582048644,Rural,C0050,Control
+297,36,General Trade,1.1380498488070332,Rural,C0050,Treatment
+298,36,General Trade,0.8670296303078232,Urban,C0050,Control
+299,36,General Trade,0.9133995176008807,Rural,C0050,Treatment
+300,36,General Trade,0.9959854320080254,Urban,C0050,Control
+301,55,General Trade,1.130950318776479,Rural,C0051,Treatment
+302,55,General Trade,0.8241915783825398,Urban,C0051,Control
+303,55,General Trade,1.041441095441559,Urban,C0051,Treatment
+304,55,General Trade,0.8780956305192057,Rural,C0051,Treatment
+305,55,General Trade,1.0812742930907677,Rural,C0051,Control
+306,55,General Trade,1.0427078233657596,Urban,C0051,Control
+307,10,E-commerce,1.1478839045329057,Rural,C0052,Treatment
+308,10,E-commerce,0.8727441085116043,Urban,C0052,Control
+309,10,E-commerce,0.992871091458311,Urban,C0052,Control
+310,10,E-commerce,1.048796153628508,Urban,C0052,Control
+311,10,E-commerce,0.9284535201048125,Rural,C0052,Treatment
+312,10,E-commerce,0.850472042520085,Urban,C0052,Treatment
+313,29,Wholesale,0.9322839434289053,Rural,C0053,Treatment
+314,29,Wholesale,1.1481940188871629,Urban,C0053,Control
+315,29,Wholesale,0.9514477534017685,Rural,C0053,Control
+316,29,Wholesale,0.943787239342399,Rural,C0053,Treatment
+317,29,Wholesale,0.8226775947692183,Rural,C0053,Control
+318,29,Wholesale,0.8998485809091304,Rural,C0053,Treatment
+319,48,General Trade,1.0562587706393833,Rural,C0054,Control
+320,48,General Trade,0.8365872604660578,Urban,C0054,Control
+321,48,General Trade,1.1139678110789988,Urban,C0054,Treatment
+322,48,General Trade,0.9852836576306456,Rural,C0054,Treatment
+323,48,General Trade,0.8590881537562455,Urban,C0054,Control
+324,48,General Trade,1.1617473993697558,Urban,C0054,Treatment
+325,3,General Trade,0.8665155564612552,Rural,C0055,Treatment
+326,3,General Trade,1.1361095097047225,Rural,C0055,Control
+327,3,General Trade,0.9269454242857561,Rural,C0055,Treatment
+328,3,General Trade,1.1324779955253617,Rural,C0055,Treatment
+329,3,General Trade,1.1846916652620898,Rural,C0055,Control
+330,3,General Trade,0.9802538817494979,Urban,C0055,Control
+331,22,General Trade,0.9869541604864683,Rural,C0056,Control
+332,22,General Trade,1.0494201033841328,Rural,C0056,Treatment
+333,22,General Trade,1.0492072354363156,Rural,C0056,Control
+334,22,General Trade,1.188465020380543,Rural,C0056,Control
+335,22,General Trade,1.007592176542273,Rural,C0056,Treatment
+336,22,General Trade,0.8802363237838211,Rural,C0056,Treatment
+337,41,Wholesale,0.9237981172601509,Rural,C0057,Treatment
+338,41,Wholesale,0.8509690898271028,Urban,C0057,Control
+339,41,Wholesale,1.0194406912269534,Rural,C0057,Treatment
+340,41,Wholesale,1.0588841083540617,Rural,C0057,Treatment
+341,41,Wholesale,0.9407949480493977,Rural,C0057,Control
+342,41,Wholesale,1.0287114670795996,Rural,C0057,Control
+343,60,Convenience Stores,0.8856979968960914,Urban,C0058,Treatment
+344,60,Convenience Stores,0.8772662498469865,Rural,C0058,Control
+345,60,Convenience Stores,1.0785293585680378,Rural,C0058,Control
+346,60,Convenience Stores,0.9909894734524648,Rural,C0058,Control
+347,60,Convenience Stores,0.8508234329904882,Urban,C0058,Treatment
+348,60,Convenience Stores,0.8199647446980481,Rural,C0058,Treatment
+349,15,General Trade,0.8436267473988736,Rural,C0059,Control
+350,15,General Trade,1.0230936512016022,Urban,C0059,Treatment
+351,15,General Trade,1.0166047979584678,Urban,C0059,Control
+352,15,General Trade,1.0645034415872034,Urban,C0059,Treatment
+353,15,General Trade,0.9967219710077639,Urban,C0059,Treatment
+354,15,General Trade,1.087455530018879,Rural,C0059,Control
+355,34,General Trade,1.0184074442282356,Urban,C0060,Treatment
+356,34,General Trade,0.8909439873775296,Urban,C0060,Control
+357,34,General Trade,0.8054123838223827,Urban,C0060,Control
+358,34,General Trade,1.114926226489019,Urban,C0060,Treatment
+359,34,General Trade,0.9779277731196471,Urban,C0060,Treatment
+360,34,General Trade,0.9552768724561929,Urban,C0060,Control
+361,53,Convenience Stores,0.8020824406048429,Rural,C0061,Control
+362,53,Convenience Stores,1.0175324629942524,Urban,C0061,Control
+363,53,Convenience Stores,1.1302834024778137,Rural,C0061,Treatment
+364,53,Convenience Stores,1.1624140085526717,Rural,C0061,Treatment
+365,53,Convenience Stores,0.9060980895797244,Urban,C0061,Control
+366,53,Convenience Stores,1.1755259203187087,Urban,C0061,Treatment
+367,8,Convenience Stores,1.1779077755714498,Rural,C0062,Treatment
+368,8,Convenience Stores,1.1445250714296862,Rural,C0062,Control
+369,8,Convenience Stores,1.0484259687869752,Rural,C0062,Control
+370,8,Convenience Stores,1.0845194318262348,Rural,C0062,Control
+371,8,Convenience Stores,1.057003015271505,Rural,C0062,Treatment
+372,8,Convenience Stores,1.0869834005815504,Urban,C0062,Treatment
+373,27,General Trade,0.99171894380188,Urban,C0063,Control
+374,27,General Trade,1.0199689775856249,Urban,C0063,Control
+375,27,General Trade,1.1639143490087223,Urban,C0063,Treatment
+376,27,General Trade,1.0417514113665225,Urban,C0063,Treatment
+377,27,General Trade,0.9376559023350326,Urban,C0063,Control
+378,27,General Trade,1.1669712035801407,Urban,C0063,Treatment
+379,46,Convenience Stores,0.803778785950626,Urban,C0064,Treatment
+380,46,Convenience Stores,0.9872060540524791,Rural,C0064,Control
+381,46,Convenience Stores,0.9105252779907873,Rural,C0064,Control
+382,46,Convenience Stores,1.1753110416779666,Urban,C0064,Control
+383,46,Convenience Stores,1.1855921030038257,Urban,C0064,Treatment
+384,46,Convenience Stores,0.8316488450946702,Rural,C0064,Treatment
+385,2,E-commerce,1.0536851509186511,Urban,C0065,Treatment
+386,2,E-commerce,0.9317867481693833,Urban,C0065,Treatment
+387,2,E-commerce,0.9512994862941666,Urban,C0065,Control
+388,2,E-commerce,0.8493883207890575,Rural,C0065,Control
+389,2,E-commerce,1.0858076625510715,Urban,C0065,Control
+390,2,E-commerce,0.902099027759707,Urban,C0065,Treatment
+391,21,Convenience Stores,0.8784468922549289,Urban,C0066,Control
+392,21,Convenience Stores,0.9776012535251044,Urban,C0066,Control
+393,21,Convenience Stores,1.0581440229687065,Rural,C0066,Control
+394,21,Convenience Stores,1.0975159760115676,Rural,C0066,Treatment
+395,21,Convenience Stores,0.9279671603940651,Rural,C0066,Treatment
+396,21,Convenience Stores,1.1018727038056553,Rural,C0066,Treatment
+397,40,General Trade,1.1864155179819738,Rural,C0067,Treatment
+398,40,General Trade,0.8748914015136119,Rural,C0067,Control
+399,40,General Trade,0.9413939953125281,Urban,C0067,Treatment
+400,40,General Trade,1.0701726089514916,Rural,C0067,Control
+401,40,General Trade,0.8118204613063336,Urban,C0067,Control
+402,40,General Trade,1.1644551553382216,Rural,C0067,Treatment
+403,59,Modern Trade,0.9101857037356508,Rural,C0068,Control
+404,59,Modern Trade,1.179279662496078,Rural,C0068,Control
+405,59,Modern Trade,1.0240568015317826,Rural,C0068,Treatment
+406,59,Modern Trade,1.1750833833987773,Urban,C0068,Treatment
+407,59,Modern Trade,0.8501355245033081,Rural,C0068,Control
+408,59,Modern Trade,1.1776577266832,Rural,C0068,Treatment
+409,14,Convenience Stores,0.9656963208677923,Rural,C0069,Control
+410,14,Convenience Stores,1.1025958147941388,Rural,C0069,Treatment
+411,14,Convenience Stores,1.1065296482048173,Rural,C0069,Treatment
+412,14,Convenience Stores,1.099603351684567,Rural,C0069,Control
+413,14,Convenience Stores,1.1410480280519262,Urban,C0069,Control
+414,14,Convenience Stores,1.0398956429905524,Urban,C0069,Treatment
+415,33,Convenience Stores,1.0071720200719894,Rural,C0070,Treatment
+416,33,Convenience Stores,1.1299496700700047,Rural,C0070,Control
+417,33,Convenience Stores,1.19707887120361,Rural,C0070,Control
+418,33,Convenience Stores,1.0511907439165078,Urban,C0070,Treatment
+419,33,Convenience Stores,1.1792197721155533,Rural,C0070,Treatment
+420,33,Convenience Stores,0.9522416260246137,Rural,C0070,Control
+421,52,E-commerce,0.8712159737388275,Rural,C0071,Treatment
+422,52,E-commerce,0.9801343447650367,Urban,C0071,Treatment
+423,52,E-commerce,1.0374186390994808,Rural,C0071,Treatment
+424,52,E-commerce,1.0642454238100685,Rural,C0071,Control
+425,52,E-commerce,1.1143246834365326,Rural,C0071,Control
+426,52,E-commerce,1.1782234168095165,Urban,C0071,Control
+427,7,General Trade,1.1570559661122453,Rural,C0072,Treatment
+428,7,General Trade,0.9453918297877041,Urban,C0072,Treatment
+429,7,General Trade,1.0065442629811014,Rural,C0072,Control
+430,7,General Trade,1.142643157180798,Rural,C0072,Control
+431,7,General Trade,0.896277662934243,Urban,C0072,Control
+432,7,General Trade,0.9620529586900118,Rural,C0072,Treatment
+433,26,General Trade,0.8418428675061244,Rural,C0073,Treatment
+434,26,General Trade,0.9773916973274475,Urban,C0073,Control
+435,26,General Trade,0.8471486908534632,Urban,C0073,Treatment
+436,26,General Trade,0.860344868187631,Rural,C0073,Control
+437,26,General Trade,1.1569208849420294,Rural,C0073,Control
+438,26,General Trade,1.1947076972303625,Urban,C0073,Treatment
+439,45,E-commerce,0.8943386761484878,Rural,C0074,Treatment
+440,45,E-commerce,1.0340552006686332,Rural,C0074,Control
+441,45,E-commerce,1.0280839448798071,Urban,C0074,Control
+442,45,E-commerce,0.8688935936626172,Rural,C0074,Control
+443,45,E-commerce,1.1820832194205575,Rural,C0074,Treatment
+444,45,E-commerce,0.8903954890977176,Urban,C0074,Treatment
+445,64,Modern Trade,1.068357470210026,Rural,C0075,Treatment
+446,64,Modern Trade,1.1001531263090094,Rural,C0075,Control
+447,64,Modern Trade,1.1633413746996977,Rural,C0075,Treatment
+448,64,Modern Trade,0.8469004642430014,Urban,C0075,Treatment
+449,64,Modern Trade,1.071719199997978,Rural,C0075,Control
+450,64,Modern Trade,0.9613114052036238,Rural,C0075,Control
+451,19,General Trade,0.8883580582668363,Urban,C0076,Control
+452,19,General Trade,1.0212704369215224,Rural,C0076,Treatment
+453,19,General Trade,0.8281045235386618,Rural,C0076,Treatment
+454,19,General Trade,0.986834750300833,Rural,C0076,Control
+455,19,General Trade,0.8947147852165872,Urban,C0076,Control
+456,19,General Trade,0.9208284145678284,Urban,C0076,Treatment
+457,38,Modern Trade,1.0150060716662743,Urban,C0077,Treatment
+458,38,Modern Trade,0.8273250120747483,Rural,C0077,Control
+459,38,Modern Trade,0.9436772001846156,Urban,C0077,Treatment
+460,38,Modern Trade,0.8191528959774669,Rural,C0077,Control
+461,38,Modern Trade,0.834017195953195,Rural,C0077,Control
+462,38,Modern Trade,0.9370998704289085,Urban,C0077,Treatment
+463,57,Modern Trade,1.0630377131631046,Rural,C0078,Control
+464,57,Modern Trade,0.9595831650407819,Rural,C0078,Treatment
+465,57,Modern Trade,0.970599608716649,Rural,C0078,Control
+466,57,Modern Trade,0.8637890890405299,Urban,C0078,Control
+467,57,Modern Trade,1.1352737452232127,Rural,C0078,Treatment
+468,57,Modern Trade,0.8720604860303601,Urban,C0078,Treatment
+469,12,Convenience Stores,0.8914618814430255,Rural,C0079,Treatment
+470,12,Convenience Stores,1.1297196696746161,Urban,C0079,Treatment
+471,12,Convenience Stores,0.8672003575445912,Rural,C0079,Treatment
+472,12,Convenience Stores,0.8716844293239788,Rural,C0079,Control
+473,12,Convenience Stores,1.0485311073630295,Rural,C0079,Control
+474,12,Convenience Stores,1.1624130902192935,Rural,C0079,Control
+475,31,General Trade,0.9898011225888079,Rural,C0080,Treatment
+476,31,General Trade,1.1807656468965326,Rural,C0080,Control
+477,31,General Trade,0.8188764559872281,Rural,C0080,Treatment
+478,31,General Trade,1.1477635017623218,Rural,C0080,Treatment
+479,31,General Trade,1.1461632163576472,Rural,C0080,Control
+480,31,General Trade,0.9682182560805546,Urban,C0080,Control
+481,50,Wholesale,1.029538739744833,Rural,C0081,Treatment
+482,50,Wholesale,1.1385822504637029,Rural,C0081,Treatment
+483,50,Wholesale,0.8194322302964716,Rural,C0081,Treatment
+484,50,Wholesale,0.954621495769628,Urban,C0081,Control
+485,50,Wholesale,0.9293049160245875,Urban,C0081,Control
+486,50,Wholesale,1.1842031262113333,Rural,C0081,Control
+487,5,Wholesale,0.9908905087655139,Rural,C0082,Control
+488,5,Wholesale,0.8844084537859,Rural,C0082,Treatment
+489,5,Wholesale,1.0109356834530565,Rural,C0082,Control
+490,5,Wholesale,1.028871427203715,Rural,C0082,Treatment
+491,5,Wholesale,1.1184013690900776,Rural,C0082,Control
+492,5,Wholesale,1.0131656475946305,Rural,C0082,Treatment
+493,24,Modern Trade,1.1304174060872656,Rural,C0083,Treatment
+494,24,Modern Trade,0.88815632188381,Rural,C0083,Control
+495,24,Modern Trade,1.1558560654483756,Urban,C0083,Control
+496,24,Modern Trade,1.124607326808961,Urban,C0083,Treatment
+497,24,Modern Trade,0.9396512801743089,Urban,C0083,Treatment
+498,24,Modern Trade,1.1230759966492678,Urban,C0083,Control
+499,43,General Trade,0.8906511951905751,Rural,C0084,Treatment
+500,43,General Trade,0.8441848058007251,Urban,C0084,Treatment
+501,43,General Trade,1.0306296066063592,Rural,C0084,Control
+502,43,General Trade,1.0821762450109702,Rural,C0084,Treatment
+503,43,General Trade,1.0232913802645345,Rural,C0084,Control
+504,43,General Trade,0.9059162980542496,Rural,C0084,Control
+505,62,Wholesale,1.1488272755635007,Urban,C0085,Treatment
+506,62,Wholesale,0.9150244504737514,Urban,C0085,Treatment
+507,62,Wholesale,1.0475390501672055,Urban,C0085,Control
+508,62,Wholesale,1.0612090463697395,Urban,C0085,Control
+509,62,Wholesale,0.9640683845211684,Urban,C0085,Treatment
+510,62,Wholesale,0.8011137329711425,Rural,C0085,Control
+511,17,Wholesale,0.8444863807002414,Urban,C0086,Control
+512,17,Wholesale,0.9121809357572054,Rural,C0086,Control
+513,17,Wholesale,0.8034542462809046,Rural,C0086,Treatment
+514,17,Wholesale,1.1298860399628674,Rural,C0086,Treatment
+515,17,Wholesale,1.0405292104096626,Urban,C0086,Control
+516,17,Wholesale,0.8659632042820584,Rural,C0086,Treatment
+517,36,Convenience Stores,1.1828896192213043,Urban,C0087,Treatment
+518,36,Convenience Stores,1.0167876821309052,Urban,C0087,Treatment
+519,36,Convenience Stores,0.8733492216850357,Rural,C0087,Control
+520,36,Convenience Stores,0.8381796109907349,Urban,C0087,Control
+521,36,Convenience Stores,1.0239189018220782,Rural,C0087,Control
+522,36,Convenience Stores,0.8151170180410262,Rural,C0087,Treatment
+523,55,Modern Trade,0.8889774314595169,Urban,C0088,Control
+524,55,Modern Trade,0.8821571364550232,Urban,C0088,Treatment
+525,55,Modern Trade,0.819676170341685,Urban,C0088,Treatment
+526,55,Modern Trade,0.9228456067237489,Rural,C0088,Treatment
+527,55,Modern Trade,0.9025849345121747,Urban,C0088,Control
+528,55,Modern Trade,0.9548157323582919,Rural,C0088,Control
+529,10,Convenience Stores,0.9093745840586621,Rural,C0089,Control
+530,10,Convenience Stores,0.8494840463861626,Rural,C0089,Control
+531,10,Convenience Stores,0.8489738987525598,Urban,C0089,Treatment
+532,10,Convenience Stores,1.092130788977158,Rural,C0089,Treatment
+533,10,Convenience Stores,1.1518307358539133,Urban,C0089,Treatment
+534,10,Convenience Stores,1.0357621699598232,Urban,C0089,Control
+535,29,Wholesale,1.0519806768997726,Rural,C0090,Control
+536,29,Wholesale,0.8009539104704466,Rural,C0090,Control
+537,29,Wholesale,1.1738726923189493,Rural,C0090,Control
+538,29,Wholesale,0.9945091604253014,Rural,C0090,Treatment
+539,29,Wholesale,0.8712907643185,Rural,C0090,Treatment
+540,29,Wholesale,1.0380933184585848,Rural,C0090,Treatment

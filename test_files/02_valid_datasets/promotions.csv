@@ -1,0 +1,91 @@
+campaign,name,sku,related,method,start,end,planned,discount,rate,fixed,variable,objective,state,stock,population,new,available
+C0001,Velora Price drop · Bagerhat,S001,S002,Consumer discounts,2024-01-08,2024-01-21,79198.11,0.2,0.0,1548.02,0.0,Growth,Completed,48693,146081,0,194775
+C0002,Rootiva Price drop · Habiganj,S048,S047,Consumer discounts,2024-01-09,2024-01-15,239744.45,0.2,0.0,5853.5,0.0,Growth,Completed,3067,9202,0,12270
+C0003,Savora Rewards · Mymensingh,S095,S096,Retailer incentives,2024-01-10,2024-01-19,41911.8,0.0,0.03,5773.72,4.68,Growth,Completed,4945,14836,0,19781
+C0004,Safelyn Combo · Shariatpur,S142,S141,Product bundling,2024-01-11,2024-01-24,142655.24,0.04,0.0,59707.94,0.0,Growth,Completed,59857,179571,0,239428
+C0005,Silkena Price drop · Dhaka,S039,S040,Consumer discounts,2024-01-12,2024-01-25,311055.24,0.2,0.0,2509.96,0.0,Growth,Completed,1875,5627,0,7503
+C0006,Nutrelle Discovery · Lalmonirhat,S086,S085,Sampling campaigns,2024-01-13,2024-01-26,45567.25,0.0,0.0,45012.02,0.0,Adoption,Completed,7532,22598,0,30131
+C0007,Hygiora Rewards · Patuakhali,S133,S134,Retailer incentives,2024-01-08,2024-01-17,65996.97,0.0,0.075,1812.43,4.5,Growth,Completed,8722,26166,0,34888
+C0008,Fresvia Rewards · Bogura,S030,S029,Retailer incentives,2024-01-09,2024-01-18,213522.18,0.0,0.05,16988.01,37.45,Growth,Completed,3904,11712,1,15616
+C0009,Cleansio Combo · Joypurhat,S077,S078,Product bundling,2024-01-10,2024-01-16,37262.41,0.04,0.0,6197.28,0.0,Growth,Completed,1410,4232,0,5643
+C0010,Mintelle Price drop · Natore,S124,S123,Consumer discounts,2024-01-11,2024-01-24,108001.56,0.15,0.0,952.64,0.0,Growth,Completed,5415,16245,0,21660
+C0011,Fresvia Spotlight · Tangail,S021,S022,Visibility campaigns,2024-01-12,2024-01-18,12923.4,0.0,0.0,11356.26,0.0,Growth,Completed,28480,85441,0,113921
+C0012,Brightora Price drop · Gazipur,S068,S067,Consumer discounts,2024-01-13,2024-01-26,266488.25,0.15,0.0,4459.73,0.0,Growth,Completed,2858,8576,0,11434
+C0013,Dentiva Combo · Meherpur,S115,S116,Product bundling,2024-01-08,2024-01-21,50167.28,0.04,0.0,7981.63,0.0,Growth,Completed,3853,11561,0,15414
+C0014,Dermelle Combo · Rangpur,S012,S011,Product bundling,2024-01-09,2024-01-22,30180.87,0.04,0.0,11968.32,0.0,Growth,Completed,14406,43218,0,57625
+C0015,Purevia Rewards · Cumilla,S059,S060,Retailer incentives,2024-01-10,2024-01-19,200923.31,0.0,0.075,6252.37,37.275,Growth,Completed,4152,12458,0,16610
+C0016,Leafora Price drop · Kushtia,S106,S105,Consumer discounts,2024-01-11,2024-01-17,59280.09,0.1,0.0,2518.0,0.0,Growth,Completed,1441,4325,0,5767
+C0017,Velora Price drop · Pabna,S003,S004,Consumer discounts,2024-01-12,2024-01-21,74185.51,0.2,0.0,830.5,0.0,Growth,Completed,6165,18496,0,24662
+C0018,Rootiva Rewards · Barishal,S050,S049,Retailer incentives,2024-01-13,2024-01-19,37718.26,0.0,0.015,10264.4,8.64,Growth,Completed,1905,5717,1,7623
+C0019,Savora Rewards · Jhalokati,S097,S098,Retailer incentives,2024-01-08,2024-01-14,83521.48,0.0,0.03,9808.85,8.82,Growth,Completed,6287,18863,0,25151
+C0020,Safelyn Combo · Narayanganj,S144,S143,Product bundling,2024-01-09,2024-01-15,58362.69,0.04,0.0,24796.95,0.0,Growth,Completed,4750,14250,0,19001
+C0021,Rootiva Spotlight · Sunamganj,S041,S042,Visibility campaigns,2024-02-10,2024-02-23,17519.69,0.0,0.0,14485.04,0.0,Growth,Completed,129846,389539,0,519385
+C0022,Nutrelle Spotlight · Feni,S088,S087,Visibility campaigns,2024-02-11,2024-02-17,60045.28,0.0,0.0,53700.74,0.0,Growth,Completed,2606,7819,0,10426
+C0023,Hygiora Spotlight · Manikganj,S135,S136,Visibility campaigns,2024-02-12,2024-02-21,12542.77,0.0,0.0,10855.8,0.0,Growth,Completed,4189,12568,0,16757
+C0024,Silkena Combo · Rajshahi,S032,S031,Product bundling,2024-02-13,2024-02-26,134626.17,0.04,0.0,53452.25,0.0,Growth,Completed,32926,98778,0,131705
+C0025,Cleansio Discovery · Chattogram,S079,S080,Sampling campaigns,2024-02-08,2024-02-17,80684.65,0.0,0.0,81134.18,0.0,Adoption,Completed,4873,14620,0,19494
+C0026,Mintelle Spotlight · Kishoreganj,S126,S125,Visibility campaigns,2024-02-09,2024-02-22,27846.65,0.0,0.0,30981.62,0.0,Growth,Completed,2964,8892,0,11856
+C0027,Fresvia Rewards · Nilphamari,S023,S024,Retailer incentives,2024-02-10,2024-02-23,42644.67,0.0,0.05,3388.81,3.4000000000000004,Growth,Completed,9022,27066,0,36089
+C0028,Brightora Rewards · Bandarban,S070,S069,Retailer incentives,2024-02-11,2024-02-24,34715.25,0.0,0.015,7681.09,11.235,Growth,Completed,1517,4551,1,6068
+C0029,Dentiva Spotlight · Jamalpur,S117,S118,Visibility campaigns,2024-02-12,2024-02-25,125845.88,0.0,0.0,145450.31,0.0,Growth,Completed,7027,21081,0,28108
+C0030,Dermelle Rewards · Naogaon,S014,S013,Retailer incentives,2024-02-13,2024-02-22,40234.25,0.0,0.05,4562.87,5.300000000000001,Growth,Completed,4432,13297,0,17729
+C0031,Brightora Rewards · Sherpur,S061,S062,Retailer incentives,2024-02-08,2024-02-14,42840.75,0.0,0.05,4352.75,0.30000000000000004,Growth,Completed,81624,244873,0,326498
+C0032,Leafora Price drop · Dinajpur,S108,S107,Consumer discounts,2024-02-09,2024-02-15,19929.5,0.05,0.0,1526.68,0.0,Growth,Completed,746,2240,0,2987
+C0033,Velora Price drop · Madaripur,S005,S006,Consumer discounts,2024-02-10,2024-02-23,122547.72,0.08,0.0,2724.68,0.0,Growth,Completed,7595,22786,0,30382
+C0034,Purevia Spotlight · Pirojpur,S052,S051,Visibility campaigns,2024-02-11,2024-02-20,43055.83,0.0,0.0,44478.92,0.0,Growth,Completed,29083,87250,0,116334
+C0035,Savora Spotlight · Brahmanbaria,S099,S100,Visibility campaigns,2024-02-12,2024-02-21,38505.87,0.0,0.0,32496.2,0.0,Growth,Completed,1969,5907,0,7876
+C0036,Safelyn Combo · Khagrachhari,S146,S145,Product bundling,2024-02-13,2024-02-19,117238.68,0.04,0.0,25933.05,0.0,Growth,Completed,7064,21194,0,28259
+C0037,Rootiva Rewards · Chapainawabganj,S043,S044,Retailer incentives,2024-02-08,2024-02-14,92002.91,0.0,0.05,10442.58,2.6,Growth,Completed,21197,63592,0,84789
+C0038,Nutrelle Combo · Thakurgaon,S090,S089,Product bundling,2024-02-09,2024-02-18,78919.59,0.04,0.0,21393.06,0.0,Growth,Completed,1471,4414,1,5885
+C0039,Hygiora Rewards · Gopalganj,S137,S138,Retailer incentives,2024-02-10,2024-02-16,53672.55,0.0,0.075,4616.01,22.05,Growth,Completed,1528,4586,0,6115
+C0040,Silkena Rewards · Munshiganj,S034,S033,Retailer incentives,2024-02-11,2024-02-17,25848.83,0.0,0.05,2277.03,6.65,Growth,Completed,2835,8505,0,11341
+C0041,Nutrelle Discovery · Satkhira,S081,S082,Sampling campaigns,2024-03-12,2024-03-18,14002.75,0.0,0.0,14062.69,0.0,Adoption,Completed,34426,103279,0,137705
+C0042,Mintelle Combo · Cox's Bazar,S128,S127,Product bundling,2024-03-13,2024-03-19,46362.33,0.04,0.0,16259.72,0.0,Growth,Completed,1318,3956,0,5275
+C0043,Fresvia Spotlight · Lakshmipur,S025,S026,Visibility campaigns,2024-03-08,2024-03-17,47486.75,0.0,0.0,38143.48,0.0,Growth,Completed,3690,11071,0,14762
+C0044,Cleansio Spotlight · Panchagarh,S072,S071,Visibility campaigns,2024-03-09,2024-03-15,17945.45,0.0,0.0,17188.11,0.0,Growth,Completed,7503,22511,0,30014
+C0045,Dentiva Price drop · Bhola,S119,S120,Consumer discounts,2024-03-10,2024-03-16,165708.62,0.2,0.0,3697.73,0.0,Growth,Completed,886,2660,0,3547
+C0046,Dermelle Spotlight · Jhenaidah,S016,S015,Visibility campaigns,2024-03-11,2024-03-20,7640.72,0.0,0.0,8199.08,0.0,Growth,Completed,2435,7305,0,9740
+C0047,Brightora Discovery · Narsingdi,S063,S064,Sampling campaigns,2024-03-12,2024-03-21,44794.4,0.0,0.0,37715.58,0.0,Adoption,Completed,6378,19135,0,25514
+C0048,Leafora Price drop · Sylhet,S110,S109,Consumer discounts,2024-03-13,2024-03-22,354249.96,0.2,0.0,2666.56,0.0,Growth,Completed,1878,5636,1,7514
+C0049,Velora Price drop · Gaibandha,S007,S008,Consumer discounts,2024-03-08,2024-03-14,174079.14,0.1,0.0,2031.3,0.0,Growth,Completed,4339,13019,0,17359
+C0050,Purevia Spotlight · Moulvibazar,S054,S053,Visibility campaigns,2024-03-09,2024-03-22,26155.07,0.0,0.0,30158.97,0.0,Growth,Completed,5087,15263,0,20351
+C0051,Leafora Rewards · Rangamati,S101,S102,Retailer incentives,2024-03-10,2024-03-16,7503.3,0.0,0.03,1383.82,0.18,Growth,Completed,25543,76631,0,102175
+C0052,Safelyn Combo · Chuadanga,S148,S147,Product bundling,2024-03-11,2024-03-17,37080.32,0.04,0.0,14552.33,0.0,Growth,Completed,1222,3668,0,4891
+C0053,Rootiva Price drop · Kurigram,S045,S046,Consumer discounts,2024-03-12,2024-03-25,395020.51,0.1,0.0,17049.22,0.0,Growth,Completed,20291,60874,0,81166
+C0054,Savora Discovery · Noakhali,S092,S091,Sampling campaigns,2024-03-13,2024-03-22,19560.47,0.0,0.0,22347.37,0.0,Adoption,Completed,15816,47449,0,63265
+C0055,Hygiora Spotlight · Barguna,S139,S140,Visibility campaigns,2024-03-08,2024-03-14,14514.36,0.0,0.0,14640.3,0.0,Growth,Completed,1343,4031,0,5375
+C0056,Silkena Combo · Jashore,S036,S035,Product bundling,2024-03-09,2024-03-18,43727.83,0.04,0.0,7234.19,0.0,Growth,Completed,2635,7906,0,10542
+C0057,Nutrelle Spotlight · Narail,S083,S084,Visibility campaigns,2024-03-10,2024-03-19,76847.23,0.0,0.0,75561.53,0.0,Growth,Completed,29418,88256,0,117674
+C0058,Mintelle Spotlight · Sirajganj,S130,S129,Visibility campaigns,2024-03-11,2024-03-17,31050.93,0.0,0.0,30065.88,0.0,Growth,Completed,834,2504,1,3339
+C0059,Fresvia Spotlight · Faridpur,S027,S028,Visibility campaigns,2024-03-12,2024-03-18,34337.3,0.0,0.0,29380.01,0.0,Growth,Completed,1564,4694,0,6259
+C0060,Cleansio Spotlight · Magura,S074,S073,Visibility campaigns,2024-03-13,2024-03-19,23626.84,0.0,0.0,19387.35,0.0,Growth,Completed,3249,9748,0,12997
+C0061,Mintelle Price drop · Rajbari,S121,S122,Consumer discounts,2024-04-08,2024-04-21,85123.72,0.2,0.0,1353.81,0.0,Growth,Completed,55802,167407,0,223209
+C0062,Dermelle Spotlight · Chandpur,S018,S017,Visibility campaigns,2024-04-09,2024-04-18,26294.96,0.0,0.0,26969.81,0.0,Growth,Completed,1415,4246,0,5662
+C0063,Brightora Discovery · Khulna,S065,S066,Sampling campaigns,2024-04-10,2024-04-23,66683.24,0.0,0.0,69846.62,0.0,Adoption,Completed,5565,16696,0,22262
+C0064,Dentiva Price drop · Netrakona,S112,S111,Consumer discounts,2024-04-11,2024-04-17,26819.35,0.1,0.0,679.35,0.0,Growth,Completed,6014,18042,0,24056
+C0065,Velora Rewards · Bandarban,S009,S010,Retailer incentives,2024-04-12,2024-04-25,27507.21,0.0,0.03,4077.84,12.959999999999999,Growth,Completed,1515,4545,0,6061
+C0066,Purevia Rewards · Jamalpur,S056,S055,Retailer incentives,2024-04-13,2024-04-26,37239.7,0.0,0.05,4739.77,11.5,Growth,Completed,2485,7457,0,9943
+C0067,Leafora Spotlight · Naogaon,S103,S104,Visibility campaigns,2024-04-08,2024-04-17,22431.16,0.0,0.0,20510.1,0.0,Growth,Completed,5461,16385,0,21846
+C0068,Safelyn Discovery · Sherpur,S150,S149,Sampling campaigns,2024-04-09,2024-04-15,115686.44,0.0,0.0,104680.81,0.0,Adoption,Completed,1754,5262,1,7016
+C0069,Rootiva Spotlight · Dinajpur,S047,S048,Visibility campaigns,2024-04-10,2024-04-19,46816.73,0.0,0.0,45767.13,0.0,Growth,Completed,2614,7843,0,10458
+C0070,Savora Spotlight · Madaripur,S094,S093,Visibility campaigns,2024-04-11,2024-04-17,36173.36,0.0,0.0,31465.36,0.0,Growth,Completed,3703,11111,0,14814
+C0071,Safelyn Price drop · Pirojpur,S141,S142,Consumer discounts,2024-04-12,2024-04-21,29797.76,0.1,0.0,761.82,0.0,Growth,Completed,35565,106695,0,142260
+C0072,Silkena Rewards · Brahmanbaria,S038,S037,Retailer incentives,2024-04-13,2024-04-19,75897.4,0.0,0.075,5165.39,34.35,Growth,Completed,1349,4047,0,5397
+C0073,Nutrelle Price drop · Khagrachhari,S085,S086,Consumer discounts,2024-04-08,2024-04-14,117285.45,0.15,0.0,3171.36,0.0,Growth,Completed,3485,10455,0,13940
+C0074,Hygiora Price drop · Chapainawabganj,S132,S131,Consumer discounts,2024-04-09,2024-04-22,89816.66,0.15,0.0,2827.04,0.0,Growth,Completed,14968,44905,0,59873
+C0075,Fresvia Combo · Thakurgaon,S029,S030,Product bundling,2024-04-10,2024-04-19,93875.11,0.04,0.0,27905.61,0.0,Growth,Completed,2190,6570,0,8761
+C0076,Cleansio Discovery · Gopalganj,S076,S075,Sampling campaigns,2024-04-11,2024-04-24,91255.14,0.0,0.0,98891.01,0.0,Adoption,Completed,3762,11288,0,15051
+C0077,Mintelle Rewards · Munshiganj,S123,S124,Retailer incentives,2024-04-12,2024-04-18,22817.46,0.0,0.03,2733.23,1.56,Growth,Completed,9794,29384,0,39179
+C0078,Dermelle Spotlight · Satkhira,S020,S019,Visibility campaigns,2024-04-13,2024-04-26,81165.86,0.0,0.0,84114.97,0.0,Growth,Completed,2531,7595,1,10127
+C0079,Brightora Discovery · Cox's Bazar,S067,S068,Sampling campaigns,2024-04-08,2024-04-17,62547.11,0.0,0.0,59467.58,0.0,Adoption,Completed,1630,4891,0,6521
+C0080,Dentiva Combo · Lakshmipur,S114,S113,Product bundling,2024-04-09,2024-04-18,49182.31,0.04,0.0,25598.36,0.0,Growth,Completed,4088,12264,0,16353
+C0081,Dermelle Rewards · Panchagarh,S011,S012,Retailer incentives,2024-05-10,2024-05-23,95992.42,0.0,0.075,8726.01,0.44999999999999996,Growth,Completed,153511,460533,0,614045
+C0082,Purevia Spotlight · Bhola,S058,S057,Visibility campaigns,2024-05-11,2024-05-20,119365.6,0.0,0.0,102980.16,0.0,Growth,Completed,5042,15126,0,20168
+C0083,Leafora Spotlight · Jhenaidah,S105,S106,Visibility campaigns,2024-05-12,2024-05-18,14503.64,0.0,0.0,14712.57,0.0,Growth,Completed,2942,8827,0,11769
+C0084,Velora Spotlight · Narsingdi,S002,S001,Visibility campaigns,2024-05-13,2024-05-19,18380.82,0.0,0.0,15325.92,0.0,Growth,Completed,8026,24080,0,32107
+C0085,Rootiva Combo · Sylhet,S049,S050,Product bundling,2024-05-08,2024-05-21,541859.56,0.04,0.0,217318.57,0.0,Growth,Completed,11412,34236,0,45648
+C0086,Savora Spotlight · Gaibandha,S096,S095,Visibility campaigns,2024-05-09,2024-05-18,84895.35,0.0,0.0,74296.09,0.0,Growth,Completed,10381,31143,0,41524
+C0087,Safelyn Combo · Moulvibazar,S143,S144,Product bundling,2024-05-10,2024-05-16,27822.55,0.04,0.0,13711.32,0.0,Growth,Completed,4575,13726,0,18302
+C0088,Silkena Rewards · Rangamati,S040,S039,Retailer incentives,2024-05-11,2024-05-24,64663.66,0.0,0.015,14358.81,12.525,Growth,Completed,3148,9444,1,12592
+C0089,Nutrelle Rewards · Chuadanga,S087,S088,Retailer incentives,2024-05-12,2024-05-25,53365.84,0.0,0.05,1614.37,12.8,Growth,Completed,3568,10704,0,14272
+C0090,Hygiora Combo · Kurigram,S134,S133,Product bundling,2024-05-13,2024-05-26,238335.91,0.04,0.0,108734.41,0.0,Growth,Completed,22443,67331,0,89775

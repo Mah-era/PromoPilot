@@ -1,0 +1,21 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/*
+!data/demo/
+exports/*
+!exports/.gitkeep
+.pytest_cache/
+.coverage
+.ruff_cache/
+.DS_Store
+
+# Local settings and release artifacts
+.env.*
+!.env.example
+*.zip
+*.db*
+*.log
+.idea/
+.vscode/

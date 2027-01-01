@@ -1,0 +1,17 @@
+flask
+pandas
+pyarrow
+scipy
+scikit-learn
+statsmodels
+openpyxl
+xlsxwriter
+reportlab
+python-pptx
+python-dotenv
+pytest
+pytest-cov
+playwright
+requests
+shapely
+pypdf
